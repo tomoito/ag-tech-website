@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.agtech.co.jp)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(node:*)",
+      "Read(//usr/local/bin/**)",
+      "Read(//Users/tomoito/.nvm/**)",
+      "Read(//Users/tomoito/**)",
+      "Bash(bun --version)",
+      "Bash(nodebrew list:*)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(/opt/homebrew/bin/node --version)",
+      "Bash(/opt/homebrew/bin/nodebrew list:*)",
+      "Bash(brew install:*)",
+      "Bash(export:*)"
+    ]
+  }
+}
